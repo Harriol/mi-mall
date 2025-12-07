@@ -1,0 +1,26 @@
+server:
+  port: 9000
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/mi61?serverTimezone=Asia/Shanghai&characterEncoding=UTF-8
+    username: root
+    password: root
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+  mapper-locations: classpath:mapper/*.xml
+
+qiniu:
+  ak: L4hVK1l3RsnhHhTXpQ-m5RK1UlnbBerDz8IEoCgs
+  sk: c4DgGxWtuxDsO65d1QcGebroc_r14NSoPTt8PFfz
+  bucket: mi68
+
+rocketmq:
+  name-server: 127.0.0.1:9876
+  producer:
+    group: producer1-group
+    send-message-timeout: 5000
+    retry-times-when-send-async-failed: 3

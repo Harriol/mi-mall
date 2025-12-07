@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>小米商城-购物车</title>
+    <link rel="stylesheet" th:href="@{mall/css/iconfont.css}">
+    <link rel="stylesheet" th:href="@{mall/css/common.css}">
+    <link rel="stylesheet" th:href="@{mall/styles/header.css}">
+    <link rel="stylesheet" th:href="@{mall/styles/cart.css}">
+    <link rel="stylesheet" th:href="@{/admin/plugins/sweetalert/sweetalert.css}"/>
+</head>
+<body>
+
+<div id="cart">
+    <div class="banner_x center">
+        <a href="/index" >
+            <div class="logo fl">
+                <img src="mall/image/new-bee-logo-3.png"/>
+            </div>
+        </a>
+
+        <div class="wdgwc fl ml20">订单创建失败</div>
+        <div class="wxts fl ml20">  </div>
+        <div class="clear"></div>
+    </div>
+    <div class="cart_line"></div>
+
+    <h1>商品库存不足</h1>
+
+</div>
+
+
+</body>
+<!-- jQuery -->
+<script th:src="@{/admin/plugins/jquery/jquery.min.js}"></script>
+<script th:src="@{/admin/plugins/sweetalert/sweetalert.min.js}"></script>
+
+</html>
